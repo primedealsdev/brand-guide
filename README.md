@@ -7,6 +7,10 @@ Internal team resources for brand guide and presentations.
 Access the live editable brand guide:
 [Brand Guide in Claude Design](https://claude.ai/design/p/aca24ad7-efc5-417b-a190-1592d106d330)
 
+### Logo Kit
+
+[Logo Kit and Brand Assets](https://claude.ai/design/p/aca24ad7-efc5-417b-a190-1592d106d330?file=Logo+Kit.html)
+
 ## Presentations
 
 Access the presentations (3 decks):
