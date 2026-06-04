@@ -52,12 +52,12 @@ This statement captures our core value: the buyer's process stays the same. What
 | `--fg` | `oklch(0.94 0.010 60)` | `#f0ebe3` | Primary text — warm ivory |
 | `--fg-mute` | `oklch(0.72 0.012 50)` | `#c4b9ae` | Secondary text |
 | `--fg-faint` | `oklch(0.55 0.014 40)` | `#8f8078` | Tertiary/placeholder |
-| **--accent** | **oklch(0.36 0.13 26)** | **#8B2E1F** | **Oxblood — brand accent** |
+| **--accent** | **oklch(0.70 0.085 35)** | **#8B2E1F** | **Oxblood — brand accent** |
 | `--ink` | `oklch(0.115 0.012 25)` | `#130e0c` | Darkest ink, buttons |
 
-The Oxblood accent `#8B2E1F` is **canonical**. This represents premium, intentional positioning — not corporate blue, not startup neon. Sophisticated restraint.
+The Clay #c2856a` is **canonical**. This represents premium, intentional positioning — not corporate blue, not startup neon. Sophisticated restraint.
 
-*Note: The primedeals.global site CSS uses `#c2856a` (clay) as the accent. This has been updated to Oxblood as of this brand kit. All brand assets in this repo reflect the canonical color.*
+*Note: The primedeals.global site CSS uses `#c2856a` (clay) as the accent. All assets reflect the canonical as of this brand kit. All brand assets in this repo reflect the canonical color.*
 
 ---
 
