@@ -1,0 +1,33 @@
+/* Prime Deals Brand — Color & Typography Tokens */
+/* Canonical oklch values; hex approximations for legacy tools */
+
+:root {
+  /* Color Palette — Oxblood Theme */
+  --bg: oklch(0.155 0.015 25); /* #1a1310 — primary background */
+  --bg-soft: oklch(0.195 0.018 25); /* #241b17 — card/section background */
+  --line: oklch(0.30 0.020 25); /* #3d2a24 — strong borders */
+  --line-soft: oklch(0.235 0.018 25); /* #2d211c — soft borders */
+  --fg: oklch(0.94 0.010 60); /* #f0ebe3 — primary text, warm ivory */
+  --fg-mute: oklch(0.72 0.012 50); /* #c4b9ae — secondary text */
+  --fg-faint: oklch(0.55 0.014 40); /* #8f8078 — tertiary/placeholder text */
+  --accent: oklch(0.36 0.13 26); /* #8B2E1F — Oxblood brand accent, canonical */
+  --ink: oklch(0.115 0.012 25); /* #130e0c — darkest ink, button backgrounds */
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'EB Garamond', Georgia, serif;
+  --font-body: 'Geist', ui-sans-serif, -apple-system, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Type Scale */
+  --text-xl: 72px; /* Display headlines */
+  --text-lg: 48px; /* Section headers */
+  --text-md: 32px; /* Subsections */
+  --text-base: 18px; /* Body text */
+  --text-sm: 14px; /* Secondary text */
+  --text-xs: 12px; /* Captions */
+
+  /* Line Heights */
+  --lh-tight: 1.1; /* Headlines */
+  --lh-normal: 1.5; /* Body */
+  --lh-relaxed: 1.6; /* Captions */
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 80" fill="none">
+
+  <g transform="rotate(45 24 40)" stroke="#8B2E1F" stroke-width="2.4">
+    <rect x="9.5" y="25.5" width="29" height="29"></rect>
+    <rect x="16" y="32" width="16" height="16" opacity="0.5"></rect>
+  </g>
+  <text class="wm" x="68" y="54" fill="#efe9e3" font-family="'Cormorant Garamond', 'EB Garamond', Georgia, serif" font-size="32" font-weight="500">primedeals<tspan fill="#8B2E1F">.</tspan>global</text>
+</svg>
